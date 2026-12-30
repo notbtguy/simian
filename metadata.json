@@ -1,0 +1,6 @@
+{
+  "name": "Simian",
+  "description": "Offline-first mental math duels, logic puzzles, memory drills, Hex strategy, streaks, and parent controls for grades 4-12.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
